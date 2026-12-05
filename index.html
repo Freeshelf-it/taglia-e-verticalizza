@@ -621,5 +621,7 @@ addEventListener("resize", () => { if (file) aggiornaTaglio(); });
 document.fonts.ready.then(() => file && disegna());
 window.__taglia = { s, apri, taglio: () => taglio, imposta: (a, b) => { taglio = [a, b]; aggiornaTaglio(); }, disegna, video };
 </script>
+<!-- Contatore anonimo di FreeShelf: solo visite e utilizzi, niente cookie né dati personali (vedi https://freeshelf-it.github.io/conta.js) -->
+<script src="/conta.js" data-app="taglia-e-verticalizza" defer></script>
 </body>
 </html>
